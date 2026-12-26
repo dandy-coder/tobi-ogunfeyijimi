@@ -4,178 +4,227 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oluwatobiloba Ogunfeyijimi — Data and Financial Analyst</title>
+<meta name="description" content="Data and financial analyst building dashboards, board reporting, financial models and finance automation. Open to remote roles.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap">
 <style>
-/* VOICE: calm, exact, a finance analyst's working notebook
-   IDEA: a scientific plate — the page reads like an annotated figure from a board pack
-   PICTURE: a drawn executive dashboard with leader-line callouts naming what Tobi builds
-   COLOUR and TYPE: white ground, ink, carmine and prussian; Century Gothic throughout
-   LAYOUT: figure first with a narrow text column, then case studies, experience, skills, contact */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mute:light-dark(#4b5160,#a3a9b6);--line:light-dark(#d9dce3,#2a303b);--car:light-dark(#c1121f,#ff5a63);--pru:light-dark(#0b4f8a,#6fb1ec);--soft:light-dark(#f4f6f9,#161a21)}
+/* VOICE: calm, honest, quietly confident; an analyst who writes for the reader
+   IDEA: the red-amber-green signal he builds for executives becomes his own signature mark
+   PICTURE: a board-ready executive card in the hero, signals lighting up once
+   COLOUR and TYPE: deep harbour navy, clean white, signal green/amber/red used only as signals; Century Gothic
+   LAYOUT: one strong navy hero, then short white sections, each answering one hiring question */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1724);--ink:light-dark(#0f1d2c,#e9eef4);--mute:light-dark(#566475,#9fb0c2);
+--line:light-dark(#e2e7ed,#223447);--soft:light-dark(#f3f6f9,#122232);
+--navy:#0e2a47;--navy2:#163a5f;--g:#2e9e6b;--a:#e0a526;--r:#d6453d;--sky:light-dark(#1f5f99,#8cc2f2)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Century Gothic","Didact Gothic",sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:24px}h3{font-size:21px;line-height:1.25}
-a{color:var(--pru)}p{margin:0 0 14px;max-width:68ch}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
-.small{font-size:14px;color:var(--mute)}
-.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Century Gothic","Didact Gothic",Futura,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:700;line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
+p{margin:0 0 14px;max-width:62ch}a{color:var(--sky)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.lead{font-size:19px;color:var(--mute);max-width:56ch;margin-bottom:36px}
+.sig{display:inline-flex;gap:5px;vertical-align:middle}.sig i{width:9px;height:9px;border-radius:50%;background:var(--g)}.sig i:nth-child(2){background:var(--a)}.sig i:nth-child(3){background:var(--r)}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:4px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
-nav b{margin-right:auto;font-size:18px}nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}nav a:hover{color:var(--car)}
-@media(max-width:600px){nav{position:static}}
+.top{position:absolute;inset:0 0 auto;z-index:4}
+.top .wrap{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+.mark{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;margin-right:auto}
+.top nav{display:flex;gap:4px 22px;flex-wrap:wrap}.top nav a{color:#c9d7e6;text-decoration:none;font-size:15px;padding:8px 0}.top nav a:hover{color:#fff}
 </style>
-<nav><div class="wrap"><b>Tobi Ogunfeyijimi</b><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
-
-<style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(36px,5vw,52px);margin-bottom:18px}
-.role{font-size:20px;color:var(--car);margin-bottom:18px}
-.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:20px 0 26px;padding:0;list-style:none;font-size:15px;color:var(--mute)}
-.cta{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;background:var(--pru);color:#fff;text-decoration:none;border-radius:4px;margin-right:10px}
-.cta.alt{background:none;color:var(--pru);border:1px solid var(--pru)}
-.cta:focus-visible,nav a:focus-visible{outline:3px solid var(--car);outline-offset:2px}
-.fig{position:relative;aspect-ratio:16/11}.fig svg{position:absolute;inset:0;width:100%;height:100%}
-@media(max-width:860px){.hero{grid-template-columns:1fr}.fig{order:2}}
-</style>
-<header class="band"><div class="wrap hero">
-  <div>
-    <h1>I turn messy finance data into reports leaders act on.</h1>
-    <div class="role">Oluwatobiloba Emmanuel Ogunfeyijimi · Data and Financial Analyst · AI enthusiast</div>
-    <p>Statistics graduate who builds the reporting systems finance teams run on: executive dashboards, board reviews, budgets, consolidated accounts and the internal tools behind them. I work across a multi-entity financial services group and, remotely, a cryptocurrency exchange, and I have done AI training-data work since 2018.</p>
-    <ul class="facts"><li>Remote · GMT+1</li><li>BSc Statistics</li><li>Power BI · Excel/VBA · Python</li></ul>
-    <a class="cta" href="#work">See the work</a><a class="cta alt" href="#contact">Get in touch</a>
-  </div>
-  <figure class="fig" aria-label="Drawing of an executive dashboard with notes on what I build">
-    <svg viewBox="0 0 640 440" role="img">
-      <defs>
-        <linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--pru)" stop-opacity=".9"/><stop offset="1" stop-color="var(--pru)" stop-opacity=".55"/></linearGradient>
-        <filter id="sh" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-opacity=".14"/></filter>
-      </defs>
-      <rect x="40" y="30" width="420" height="380" rx="10" fill="var(--soft)" stroke="var(--line)" filter="url(#sh)"/>
-      <rect x="40" y="30" width="420" height="42" rx="10" fill="var(--pru)"/><rect x="40" y="60" width="420" height="12" fill="var(--pru)"/>
-      <text x="62" y="57" fill="#fff" font-size="15" font-family="Century Gothic,Didact Gothic,sans-serif">Daily executive view</text>
-      <g font-family="Century Gothic,Didact Gothic,sans-serif" font-size="12" fill="var(--ink)">
-        <text x="62" y="102">Five-pillar signal</text>
-        <g id="rag"></g>
-        <text x="62" y="222">Flows: today vs yesterday</text>
-        <g id="bars"></g>
-        <text x="62" y="352">Budget tracker</text>
-        <rect x="62" y="364" width="370" height="12" rx="6" fill="var(--line)"/><rect x="62" y="364" width="248" height="12" rx="6" fill="var(--car)"/>
-      </g>
-      <g stroke="var(--mute)" stroke-width="1" fill="none"><path d="M432 120 H500"/><path d="M432 270 H500"/><path d="M432 370 H500"/></g>
-      <g fill="var(--car)"><circle cx="432" cy="120" r="4"/><circle cx="432" cy="270" r="4"/><circle cx="432" cy="370" r="4"/></g>
-      <g font-family="Century Gothic,Didact Gothic,sans-serif" font-size="13" fill="var(--ink)">
-        <text x="506" y="116">RAG signals</text><text x="506" y="132" fill="var(--mute)">set by rules</text>
-        <text x="506" y="266">Power BI,</text><text x="506" y="282" fill="var(--mute)">daily refresh</text>
-        <text x="506" y="366">Board-ready</text><text x="506" y="382" fill="var(--mute)">in one view</text>
-      </g>
-    </svg>
-    <figcaption class="small">Illustration of the kind of dashboard I build. No real figures shown.</figcaption>
-  </figure>
+<header class="top"><div class="wrap">
+  <a class="mark" href="#"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>Tobi Ogunfeyijimi</a>
+  <nav aria-label="Sections"><a href="#bring">What I bring</a><a href="#work">Work</a><a href="#path">Experience</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <style>
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px}
-.card{border:1px solid var(--line);border-radius:8px;padding:24px;background:var(--bg);display:flex;flex-direction:column}
-.card .tag{font-size:14px;color:var(--car);margin-bottom:8px}
-.card h3{margin-bottom:12px}
-.card dl{margin:6px 0 0;font-size:15.5px}.card dt{font-weight:600;margin-top:10px}.card dd{margin:2px 0 0;color:var(--mute)}
-.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:16px}
-.tools span{font-size:13px;padding:3px 9px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 500px at 85% 10%,#1d4a77 0,transparent 60%);opacity:.9}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:clamp(120px,14vw,160px);padding-bottom:clamp(64px,8vw,110px)}
+.avail{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#d8e4f0;border:1px solid #31557c;border-radius:99px;padding:6px 14px 6px 10px;margin-bottom:26px}
+.avail b{width:9px;height:9px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px #2e9e6b33}
+.hero h1{font-size:clamp(38px,5.6vw,62px);line-height:1.04;margin-bottom:22px}
+.hero .who{font-size:18px;color:#a9c0d8;margin-bottom:10px}
+.hero p.pitch{font-size:19px;color:#d8e4f0;max-width:48ch;margin-bottom:34px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font:inherit;font-size:16px;font-weight:700;text-decoration:none;cursor:pointer;border:0}
+.btn.pri{background:#fff;color:var(--navy)}.btn.pri:hover{background:#e7eef6}
+.btn.sec{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #4a6f96}.btn.sec:hover{box-shadow:inset 0 0 0 1px #fff}
+.card{background:#fff;color:#0f1d2c;border-radius:14px;padding:24px 24px 20px;box-shadow:0 30px 60px -20px #00000066,0 0 0 1px #ffffff14;transform:rotate(1.2deg)}
+.card .hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px}
+.card .hd b{font-size:16px}.card .hd span{font-size:13px;color:#6b7a8b}
+.pill{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:20px}
+.pill div{background:#f3f6f9;border-radius:8px;padding:12px 4px 10px;text-align:center;font-size:12px;color:#3d4b5b}
+.pill i{display:block;width:18px;height:18px;border-radius:50%;margin:0 auto 8px;background:#d3dbe4;animation:lit .5s ease-out forwards;animation-delay:var(--d)}
+@keyframes lit{to{background:var(--c)}}
+.spark{height:84px;margin-bottom:14px}.spark svg{width:100%;height:100%;display:block}
+.meter{display:flex;justify-content:space-between;font-size:13px;color:#3d4b5b;margin-bottom:6px}
+.bar{height:8px;border-radius:9px;background:#e6ebf0;overflow:hidden}.bar i{display:block;height:100%;width:68%;background:var(--navy2);border-radius:9px}
+.cap{font-size:12.5px;color:#93a9c0;margin-top:14px;text-align:right}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.card{transform:none;max-width:460px}}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="avail"><b></b>Open to remote roles</div>
+      <div class="who">Oluwatobiloba Emmanuel Ogunfeyijimi</div>
+      <h1>I turn raw finance data into decisions leaders trust.</h1>
+      <p class="pitch">Data and financial analyst. I build the dashboards, board reports, models and tools that finance teams run on, and I write them so anyone in the room can follow.</p>
+      <div class="btns">
+        <a class="btn pri" href="mailto:oluwatobilobaogunfeyijimi@gmail.com">Email me</a>
+        <a class="btn sec" href="https://www.linkedin.com/in/tobi-ogunfeyijimi">LinkedIn profile</a>
+      </div>
+    </div>
+    <figure class="card" style="margin:0" aria-label="Illustration of an executive dashboard">
+      <div class="hd"><b>Daily executive view</b><span>Refreshed this morning</span></div>
+      <div class="pill">
+        <div><i style="--c:var(--g);--d:.3s"></i>Growth</div>
+        <div><i style="--c:var(--g);--d:.45s"></i>Operations</div>
+        <div><i style="--c:var(--a);--d:.6s"></i>Team</div>
+        <div><i style="--c:var(--g);--d:.75s"></i>Systems</div>
+        <div><i style="--c:var(--r);--d:.9s"></i>Risk</div>
+      </div>
+      <div class="spark"><svg viewBox="0 0 300 84" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="f" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#163a5f" stop-opacity=".22"/><stop offset="1" stop-color="#163a5f" stop-opacity="0"/></linearGradient></defs>
+        <path d="M0 62 C30 58 45 40 75 44 S120 60 150 38 S205 30 230 22 S275 26 300 12 V84 H0Z" fill="url(#f)"/>
+        <path d="M0 62 C30 58 45 40 75 44 S120 60 150 38 S205 30 230 22 S275 26 300 12" fill="none" stroke="#163a5f" stroke-width="2.5"/>
+        <circle cx="300" cy="12" r="4" fill="#163a5f"/></svg></div>
+      <div class="meter"><span>Budget used, year to date</span><span>On track</span></div>
+      <div class="bar"><i></i></div>
+      <figcaption class="cap">Illustration of my work. No real figures.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,44px) 32px}@media(max-width:960px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.grid4{grid-template-columns:1fr}}
+.cap4 h3{font-size:20px;margin:16px 0 10px}
+.cap4 p{color:var(--mute);font-size:16px}
+.cap4 .ic{width:44px;height:44px;border-radius:10px;background:var(--soft);display:grid;place-items:center}
+.cap4 .ic svg{width:24px;height:24px;stroke:var(--sky);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<section class="band" id="bring"><div class="wrap">
+  <h2>What I bring to a team</h2>
+  <p class="lead">The four things finance and data teams usually hire for, and where I have done each one in real jobs.</p>
+  <div class="grid4">
+    <div class="cap4"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 16v-4M12 16V8M17 16v-6"/></svg></div>
+      <h3>Dashboards and BI</h3><p>Power BI reports with correct month, week and year-to-date logic, scheduled refresh, and simple red-amber-green signals executives read in seconds.</p></div>
+    <div class="cap4"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div>
+      <h3>Financial reporting</h3><p>Monthly performance reports, board reviews and consolidated accounts across several entities, with commentary written for non-finance readers.</p></div>
+    <div class="cap4"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 19l5-6 4 3 7-9"/><path d="M16 7h4v4"/></svg></div>
+      <h3>Modelling and analysis</h3><p>A full financial model for a crypto exchange, trade-data analysis that found where revenue was leaking, and daily balance reconciliation.</p></div>
+    <div class="cap4"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div>
+      <h3>Automation and tools</h3><p>Excel VBA apps, Python report pipelines and automated decks that take repeat work off a team's plate for good.</p></div>
+  </div>
+</div></section>
+
+<style>
 #work{background:var(--soft)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 56px;padding:40px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:8px}
+.proj .k{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--mute);margin-bottom:12px}
+.proj h3{font-size:clamp(22px,2.4vw,27px);line-height:1.2}
+.proj p{color:var(--ink)}
+.res{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:6px 0 16px;font-size:16px}
+.res .sig{margin-top:7px;flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:13.5px;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:4px 12px;background:var(--bg)}
+@media(max-width:760px){.proj{grid-template-columns:1fr}}
 </style>
 <section class="band" id="work"><div class="wrap">
   <h2>Selected work</h2>
-  <p class="small">Employers are anonymised and no confidential figures are shown.</p>
-  <div class="cards" id="cards"></div>
+  <p class="lead">Three projects that show how I work. Employers are not named and no confidential figures are shown.</p>
+  <div id="projects"></div>
 </div></section>
 
 <style>
-.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}
-.job .when{color:var(--mute);font-size:15px}.job .org{font-size:15px;color:var(--mute);margin-top:4px}
-.job ul{margin:0;padding-left:20px}.job li{margin-bottom:8px;max-width:72ch}
-@media(max-width:700px){.job{grid-template-columns:1fr}}
+.path{list-style:none;margin:28px 0 0;padding:0;position:relative}
+.path::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.path li{position:relative;padding:0 0 34px 44px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px}
+.path li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--sky)}
+.path li.now::before{background:var(--g);border-color:var(--g)}
+.path h3{font-size:19px}.path .org{color:var(--mute);font-size:15.5px;grid-column:1}
+.path .when{color:var(--mute);font-size:14.5px;white-space:nowrap;grid-row:1;grid-column:2}
+.path .what{grid-column:1/-1;margin-top:6px;font-size:16px;max-width:70ch}
+@media(max-width:600px){.path li{grid-template-columns:1fr}.path .when{grid-column:1;grid-row:auto}}
+.edu{margin-top:8px;padding:20px 22px;border:1px solid var(--line);border-radius:10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px}
 </style>
-<section class="band" id="experience"><div class="wrap">
+<section class="band" id="path"><div class="wrap">
   <h2>Experience</h2>
-  <div id="jobs"></div>
-  <div class="job"><div><h3>Education</h3></div><div><b>BSc Statistics</b> · Al-Hikmah University, Ilorin · 2024</div></div>
+  <ol class="path" id="jobs"></ol>
+  <div class="edu"><span><b>BSc Statistics</b>, Al-Hikmah University, Ilorin</span><span style="color:var(--mute)">2024</span></div>
 </div></section>
 
 <style>
-#skills{background:var(--pru);color:#fff}#skills h2{color:#fff}
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:26px}
-.sk h3{font-size:18px;margin-bottom:10px;color:#ffd5d8}.sk p{font-size:16px;color:#e6eef7}
+.how{background:var(--navy);color:#fff}
+.how h2{color:#fff}
+.how .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px 44px;margin-top:30px}
+.how h3{font-size:19px;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.how h3 i{width:10px;height:10px;border-radius:50%;flex:none}
+.how p{color:#c4d4e5;font-size:16px}
+.tool{margin-top:48px;padding-top:30px;border-top:1px solid #2a4d73}
+.tool p{color:#a9c0d8;font-size:15px;margin-bottom:12px}
+.tool div{display:flex;flex-wrap:wrap;gap:8px}.tool span{font-size:14px;color:#fff;border:1px solid #3a6189;border-radius:99px;padding:5px 13px}
 </style>
-<section class="band" id="skills"><div class="wrap">
-  <h2>What I work with</h2>
-  <div class="sk" id="sk"></div>
-</div></section>
-
-<style>
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
-.contact table{width:100%;border-collapse:collapse;font-size:16px}.contact td{padding:12px 0;border-bottom:1px solid var(--line)}
-.contact td:first-child{color:var(--mute);width:7em}.contact td{overflow-wrap:anywhere}
-@media(max-width:700px){.contact{grid-template-columns:1fr}}
-footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
-</style>
-<section class="band" id="contact"><div class="wrap contact">
-  <div>
-    <h2>Open to remote roles</h2>
-    <p>Data analyst, BI, FP&amp;A and fintech finance roles, plus AI training-data projects. I work async-first, document my processes, and deliver reports people can read without me in the room.</p>
+<section class="band how"><div class="wrap">
+  <h2>How I work</h2>
+  <div class="cols">
+    <div><h3><i style="background:var(--g)"></i>Every number traces back</h3><p>If a figure is on a slide, I can show you the row it came from. Where the data is unclear, I flag it rather than guess.</p></div>
+    <div><h3><i style="background:var(--a)"></i>Written for the reader</h3><p>A board member should understand a report without me in the room. Plain words, one clear message per page.</p></div>
+    <div><h3><i style="background:var(--r)"></i>Automate the repeat</h3><p>If I do something twice, I document it. If I do it three times, I build a tool so nobody has to do it again.</p></div>
   </div>
-  <table>
-    <tr><td>Email</td><td><a href="mailto:oluwatobilobaogunfeyijimi@gmail.com">oluwatobilobaogunfeyijimi@gmail.com</a></td></tr>
-    <tr><td>LinkedIn</td><td><a href="https://www.linkedin.com/in/tobi-ogunfeyijimi">linkedin.com/in/tobi-ogunfeyijimi</a></td></tr>
-    <tr><td>Time zone</td><td>GMT+1 · overlaps UK, Europe and US East mornings</td></tr>
-    <tr><td>Location</td><td>Remote</td></tr>
-  </table>
+  <div class="tool"><p>Tools I use every week</p><div>
+    <span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span><span>VBA</span><span>Python</span><span>SharePoint</span><span>PowerPoint</span><span>AI-assisted workflows</span>
+  </div></div>
 </div></section>
-<footer><div class="wrap">Oluwatobiloba Emmanuel Ogunfeyijimi · Data and Financial Analyst · <a href="mailto:oluwatobilobaogunfeyijimi@gmail.com">oluwatobilobaogunfeyijimi@gmail.com</a></div></footer>
+
+<style>
+.contact{text-align:left}
+.contact .big{font-size:clamp(20px,3.6vw,34px);font-weight:700;word-break:break-word;color:var(--ink);text-decoration:none;border-bottom:3px solid var(--g);display:inline-block;margin:4px 0 26px}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn.dk{background:var(--navy);color:#fff}.btn.dk:hover{background:var(--navy2)}
+.btn.ln{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}.btn.ln:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+#copied{font-size:14px;color:var(--g);min-height:20px}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p class="lead">I'm looking for a remote role in data analysis, BI, FP&amp;A or fintech finance. If your team needs clearer numbers, I'd like to hear from you.</p>
+  <a class="big" href="mailto:oluwatobilobaogunfeyijimi@gmail.com">oluwatobilobaogunfeyijimi@gmail.com</a>
+  <div class="row">
+    <button class="btn dk" id="copy" type="button">Copy email address</button>
+    <a class="btn ln" href="https://www.linkedin.com/in/tobi-ogunfeyijimi">linkedin.com/in/tobi-ogunfeyijimi</a>
+    <span id="copied" role="status"></span>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>Oluwatobiloba Emmanuel Ogunfeyijimi</span><span>Working remotely, GMT+1</span></div></footer>
 
 <script>
 {
-const cards=[
- {tag:"Executive reporting",t:"Daily CEO dashboard with a five-pillar signal framework",p:"Leadership at a multi-entity financial services group had no single daily view of how the business was doing.",d:"Designed a five-pillar framework (growth, operations, team, technology, risk) with red-amber-green signals set by rules, built it as a Python-generated HTML report, then mapped it to a Power BI build.",r:"One page the CEO can read each morning, with clear thresholds instead of opinion.",tools:["Python","HTML","Power BI","DAX"]},
- {tag:"Internal tool",t:"Performance appraisal system for 85 staff across three entities",p:"The old appraisal workbook broke every cycle and had to be rebuilt by hand.",d:"Built an Excel VBA app with entity, department and employee navigation, per-user passwords with forced change at first login, supervisor review, evidence stored in a private SharePoint library, and automated scoring with a 70/30 KPI and behaviour split, capped scores and grade bands.",r:"In use across all staff, replacing a manual rebuild every six-month cycle.",tools:["Excel VBA","SharePoint","KPI design"]},
- {tag:"BI engineering",t:"Investment operations dashboard rebuilt in Power BI",p:"Daily inflows and outflows by client and product lived in Excel and were compared by hand.",d:"Moved the report to Power BI with a scheduled midday refresh, and wrote DAX that takes the latest snapshot rather than summing cumulative tables, so month, week and year-to-date figures are correct.",r:"Current day vs previous day, by client and product, without manual work.",tools:["Power BI","DAX","Power Query"]},
- {tag:"Fintech analytics",t:"Revenue concentration and fee-capture analysis at a crypto exchange",p:"Management wanted to know what was really driving trading revenue.",d:"Analysed trade data by asset and margin tier, measured how concentrated revenue was in one asset, and traced a fee-capture gap in naira-quoted pairs. Also built the exchange's full financial model.",r:"Gave the business a specific gap to close and a clearer view of revenue risk.",tools:["Excel","Python","Trade data"]},
- {tag:"Board reporting",t:"Board reviews, monthly performance reports and automated decks",p:"Three entities needed consistent board and committee packs on tight deadlines.",d:"Produced quarterly board reviews, monthly performance reports and weekly finance packs; regenerated 12-slide decks by editing the PowerPoint file structure directly, with charts rendered in code and plain-language commentary for non-finance directors.",r:"Faster, consistent packs that non-technical board members can follow.",tools:["PowerPoint","Chart.js","Python","Financial statements"]},
- {tag:"Finance operations",t:"Daily balance reconciliation and multi-currency payroll design",p:"A crypto exchange needed tighter control over balances and a fairer pay structure.",d:"Maintain a daily-updated audit sheet reconciling stablecoin and other balances against assets under management, feeding overnight liquidity reporting; designed a payroll with gross pay set in USD, split between USD and naira, with tax and pension applied to the naira portion.",r:"Balances checked every day; payroll rules written down and repeatable.",tools:["Excel","Reconciliation","Payroll"]}
-];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById('cards').innerHTML=cards.map(c=>`<article class="card"><div class="tag">${esc(c.tag)}</div><h3>${esc(c.t)}</h3><dl><dt>Problem</dt><dd>${esc(c.p)}</dd><dt>What I did</dt><dd>${esc(c.d)}</dd><dt>Outcome</dt><dd>${esc(c.r)}</dd></dl><div class="tools">${c.tools.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join('');
-
+const projects=[
+ {k:"Executive reporting",t:"A daily dashboard the CEO reads in one minute",p:"Leadership at a multi-entity financial services group had no single daily view of the business. I designed a five-pillar framework with red-amber-green signals set by clear rules, built it as a Python report, and mapped it to Power BI.",r:"One page each morning that shows what needs attention, with no debate over what the colours mean.",tags:["Python","Power BI","DAX","KPI design"]},
+ {k:"Internal tool",t:"A performance appraisal system for 85 staff",p:"The old appraisal workbook broke every cycle and had to be rebuilt by hand. I built an Excel VBA app with personal logins, supervisor review, evidence stored in SharePoint and automatic scoring and grading, plus the KPI framework behind it.",r:"Now used by all staff across three companies, replacing a manual rebuild every six months.",tags:["Excel VBA","SharePoint","KPI framework"]},
+ {k:"Fintech analysis",t:"Finding where a crypto exchange's revenue was leaking",p:"Management wanted to know what really drove trading revenue. I analysed trade data by asset and margin tier, measured how much revenue depended on one asset, and traced a fee-capture gap in naira-quoted pairs.",r:"A specific gap to close and a clear picture of revenue risk, backed by a full financial model.",tags:["Excel","Python","Financial modelling"]}
+];
+document.getElementById('projects').innerHTML=projects.map(x=>`<article class="proj"><div><div class="k"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>${esc(x.k)}</div><h3>${esc(x.t)}</h3></div><div><p>${esc(x.p)}</p><div class="res"><span class="sig" aria-hidden="true"><i></i></span><span><b>Result:</b> ${esc(x.r)}</span></div><div class="tags">${x.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></article>`).join('');
 const jobs=[
- {role:"Data and Financial Analyst",org:"Nigerian financial services group (asset management, microfinance bank, lending)",when:"July 2025 – present",b:["Build daily executive and investment-operations dashboards in Python and Power BI.","Prepare monthly performance reports, weekly finance packs and quarterly board reviews for three entities.","Review and correct the group's consolidated accounts.","Prepared financial statements for a lending subsidiary, including expected credit loss provisioning.","Built and run the group's performance appraisal system for 85 staff, including the KPI framework and automated scoring.","Prepared a board proposal for a regulatory capital raise and the annual budget workbook."]},
- {role:"Data and Financial Analyst",org:"Cryptocurrency exchange (remote)",when:"May 2026 – present",b:["Built the exchange's full financial model and enter daily trade data.","Analyse trade data for revenue drivers, asset concentration and fee capture.","Maintain daily balance reconciliation against assets under management and support overnight liquidity reporting.","Built a year-to-date board presentation and a macroeconomic analysis deck for the team.","Designed a USD/naira split payroll structure."]},
- {role:"AI Training Data Annotator",org:"AI training platforms",when:"2018 – present",b:["Label and review data used to train AI models, following detailed task guidelines and quality checks."]},
- {role:"Statistics Intern",org:"State government statistics bureau, Lagos",when:"June 2021 – October 2023",b:["Rotated through the databank, socio-economic, local government, transport and support services divisions, including entering vehicle and driver records."]}
+ {now:1,r:"Data and Financial Analyst",o:"Cryptocurrency exchange, remote",w:"May 2026 – present",d:"Financial model, trade-data analysis, daily balance reconciliation and board reporting."},
+ {now:1,r:"Data and Financial Analyst",o:"Financial services group: asset management, microfinance bank, lending",w:"July 2025 – present",d:"Executive dashboards, board reviews, consolidated accounts and the group appraisal system."},
+ {now:1,r:"AI Training Data Annotator",o:"AI training platforms, remote",w:"2018 – present",d:"Labelling and reviewing data used to train AI models, to detailed quality standards."},
+ {now:0,r:"Statistics Intern",o:"State government statistics bureau, Lagos",w:"June 2021 – October 2023",d:"Data collection and records management across five statistics divisions."}
 ];
-document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div><h3>${esc(j.role)}</h3><div class="org">${esc(j.org)}</div><div class="when">${esc(j.when)}</div></div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
-
-const sk=[
- ["Business intelligence","Power BI, DAX time intelligence, Power Query, scheduled refresh, rule-based RAG signals."],
- ["Excel and automation","Advanced Excel, VBA applications, SharePoint-backed workflows, PowerPoint file automation."],
- ["Python and data","Python reporting pipelines, HTML reports, Chart.js charts, data cleaning and quality checks."],
- ["Finance","Management accounts, financial statements, consolidation, budgeting, financial modelling, board packs, reconciliation, KPI design."],
- ["Statistics and AI","Statistics degree, AI training-data annotation since 2018, AI-assisted workflows for reporting."]
-];
-document.getElementById('sk').innerHTML=sk.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
-
-const rag=document.getElementById('rag');const pill=["Grow","Run","Team","Engine","Protect"];const col=["var(--pru)","var(--car)","var(--pru)","var(--mute)","var(--pru)"];
-rag.innerHTML=pill.map((n,i)=>`<g transform="translate(${62+i*76},116)"><rect width="66" height="74" rx="6" fill="var(--bg)" stroke="var(--line)"/><circle cx="33" cy="28" r="14" fill="${col[i]}"/><text x="33" y="62" text-anchor="middle" font-size="11">${n}</text></g>`).join('');
-const bars=document.getElementById('bars');const h=[[62,48],[40,55],[78,70],[30,36],[58,66],[46,40]];
-bars.innerHTML=h.map(([a,b],i)=>`<rect x="${70+i*62}" y="${330-a}" width="20" height="${a}" fill="url(#g)"/><rect x="${92+i*62}" y="${330-b}" width="20" height="${b}" fill="var(--line)"/>`).join('')+`<line x1="62" x2="432" y1="330" y2="330" stroke="var(--mute)"/>`;
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<li class="${j.now?'now':''}"><h3>${esc(j.r)}</h3><span class="when">${esc(j.w)}</span><span class="org">${esc(j.o)}</span><span class="what">${esc(j.d)}</span></li>`).join('');
+const btn=document.getElementById('copy'),msg=document.getElementById('copied');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('oluwatobilobaogunfeyijimi@gmail.com');msg.textContent='Email address copied';}catch(e){msg.textContent='Copy failed. Select the address above instead.';}setTimeout(()=>msg.textContent='',3000);});
 }
 </script>
 </body>
